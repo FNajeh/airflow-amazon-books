@@ -1,0 +1,10 @@
+{"timestamp":"2026-05-08T21:21:25.161521Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":209}
+{"timestamp":"2026-05-08T21:21:25.164294Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/amazon_dag.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-05-08T21:21:25.364870Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-05-08T21:21:25.367060Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-05-08T21:21:25.368014Z","level":"info","event":"Current task name:insert_book_data","logger":"task.stdout"}
+{"timestamp":"2026-05-08T21:21:25.368573Z","level":"info","event":"Dag name:fetch_and_store_amazon_books","logger":"task.stdout"}
+{"timestamp":"2026-05-08T21:21:25.439285Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":229}
+{"timestamp":"2026-05-08T21:21:25.475793Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-05-08T21:21:25.476738Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-05-08T21:21:25.477387Z","level":"info","event":"Task operator:<Task(PythonOperator): insert_book_data>","logger":"task.stdout"}
